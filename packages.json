@@ -1,7 +1,7 @@
 {
   "metadata": {
     "upstream_url": "https://raw.githubusercontent.com/CachyOS/cachyos-calamares/cachyos-dev/src/modules/netinstall/netinstall.yaml",
-    "last_synced": "2026-08-31T12:52:37.551593",
+    "last_synced": "2026-09-27T11:31:13.415842",
     "last_updated": "2026-01-12"
   },
   "desktop_environments": {
@@ -209,6 +209,7 @@
         "cosmic-settings-daemon",
         "cosmic-terminal",
         "cosmic-text-editor",
+        "cosmic-viewer",
         "cosmic-wallpapers",
         "cosmic-workspaces",
         "gnome-keyring",
